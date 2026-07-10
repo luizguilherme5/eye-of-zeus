@@ -1,0 +1,27 @@
+{
+  "name": "eye-of-zeus",
+  "version": "1.0.0",
+  "description": "Lean market, requirements, UX, TDD, code, and manual-QA workflow for Codex.",
+  "author": {
+    "name": "luizguilherme5",
+    "url": "https://github.com/luizguilherme5"
+  },
+  "homepage": "https://github.com/luizguilherme5/eye-of-zeus",
+  "repository": "https://github.com/luizguilherme5/eye-of-zeus",
+  "license": "MIT",
+  "keywords": ["product", "ux", "tdd", "refactoring", "codex"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Eye of Zeus",
+    "shortDescription": "Lean product and software delivery loop",
+    "longDescription": "A single lightweight workflow that moves from market and requirements through UX, TDD, implementation, and local manual QA.",
+    "developerName": "luizguilherme5",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": [
+      "Analyze this product and recommend the next valuable slice.",
+      "Find UX, feature, bug, and refactor gaps in this repository.",
+      "Implement the next approved improvement with TDD and manual QA."
+    ]
+  }
+}

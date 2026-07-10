@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eye of Zeus"
+  short_description: "Lean product, UX, and software delivery loop"
+  default_prompt: "Use $eye-of-zeus to inspect this product and deliver the next valuable improvement."
